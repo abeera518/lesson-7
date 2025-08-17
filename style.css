@@ -1,0 +1,26 @@
+/* global css */
+* {
+    font-size: 60px;
+ font-weight: 128;
+}
+.my-class {
+    color: red;
+}   
+h4 {
+    color: blue;
+}
+h3 {
+    color: green;
+}
+h2 {
+    color: brown;
+}
+p,h1 {
+    color: rgb(167, 80, 80);
+}
+#my-id {
+    color: purple;
+}
+h5 {
+    color: rgb(63, 70, 59);
+}
